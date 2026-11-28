@@ -11,7 +11,6 @@ public class Pistol : MonoBehaviour
 
     private int CurrentAmmo = 12;
     private int MaxAmmo = 12;
-    private int Ammo = 999;
     public float FireRate = 1.5f;
     private float FireTime = 0f;
     private float Damage = 2.5f;
@@ -102,7 +101,7 @@ public class Pistol : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.R))
         {
-            if (!Reloading && Ammo > 0 && CurrentAmmo < MaxAmmo)
+            if (!Reloading && CurrentAmmo < MaxAmmo)
             {
                 StartCoroutine(Reload());
             }
@@ -111,7 +110,7 @@ public class Pistol : MonoBehaviour
 
     IEnumerator Reload()
     {
-        if (Reloading || Ammo <= 0)
+        if (Reloading )
             yield break;
 
         Reloading = true;
@@ -129,7 +128,7 @@ public class Pistol : MonoBehaviour
 
         int Used = MaxAmmo - CurrentAmmo;
 
-        Ammo -= Used;
+    
         CurrentAmmo = MaxAmmo;
 
         Reloading = false;

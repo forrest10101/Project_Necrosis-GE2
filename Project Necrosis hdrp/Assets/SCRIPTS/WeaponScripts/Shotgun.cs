@@ -11,7 +11,6 @@ public class Shotgun : MonoBehaviour
 
     private int CurrentAmmo = 8;
     private int MaxAmmo = 8;
-    private int Ammo = 999;
     public float FireRate = 1.5f;
     private float FireTime = 0f;
     private float Damage = 4f;
@@ -112,7 +111,7 @@ public class Shotgun : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.R))
         {
-            if (!Reloading && Ammo > 0 && CurrentAmmo < MaxAmmo)
+            if (!Reloading && CurrentAmmo < MaxAmmo)
             {
                 StartCoroutine(Reload());
             }
@@ -121,7 +120,7 @@ public class Shotgun : MonoBehaviour
 
     IEnumerator Reload()
     {
-        if (Reloading || Ammo <= 0)
+        if (Reloading )
             yield break;
 
         Reloading = true;
@@ -138,7 +137,7 @@ public class Shotgun : MonoBehaviour
 
         int Used = MaxAmmo - CurrentAmmo;
 
-        Ammo -= Used;
+        
         CurrentAmmo = MaxAmmo;
 
         Reloading = false;

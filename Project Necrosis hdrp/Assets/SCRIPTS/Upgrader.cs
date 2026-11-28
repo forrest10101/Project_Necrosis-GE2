@@ -16,7 +16,7 @@ public class Upgrader : MonoBehaviour
 
 
     private bool PlayerNearby = false;
-    private int Cost = 500;
+    private int Cost = 2500;
     private bool PistolUpgraded = false;
     private bool RifleUpgraded = false;
     private bool ShotgunUpgraded = false;
