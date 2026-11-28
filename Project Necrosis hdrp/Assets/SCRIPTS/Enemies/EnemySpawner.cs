@@ -95,6 +95,7 @@ public class EnemySpawner : MonoBehaviour
 
             GameObject enemyPrefab = ChooseEnemyPrefab();
 
+
             if (enemyPrefab == null)
             {
                 UnityEngine.Debug.Log("No enemy prefab assigned on " + gameObject.name);
@@ -115,7 +116,18 @@ public class EnemySpawner : MonoBehaviour
 
     private GameObject ChooseEnemyPrefab()
     {
-        if (currentRound >= 3 && UpgradePrefab != null)
+        if (currentRound >= 15 && TankPrefab != null)
+        {
+            
+
+            if (UnityEngine.Random.Range(0f, 100f) <= 3)
+            {
+                return TankPrefab;
+            }
+        }
+
+
+        if (currentRound >= 4 && UpgradePrefab != null)
         {
             float UpgradeChance = Mathf.Clamp(currentRound * 8f, 0f, 75f);
 
