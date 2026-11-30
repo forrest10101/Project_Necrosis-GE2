@@ -1051,106 +1051,18 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '<font="RAJDHANI-BOLD"><size=96><color="red">PROJECT NECROSIS</color></size></font>
-
-    Created
-    by Oddform Unlimited
-
-
-    <font="RAJDHANI-BOLD">Lead Programmer</font>
-
-    Andrew
-    Forrest
-
-
-    <font="RAJDHANI-BOLD">Lead Artist</font>
-
-    Evan Montgomery
-
-
-    <font="RAJDHANI-BOLD">Level
-    Designer</font>
-
-    Lyall McClue
-
-
-    <font="RAJDHANI-BOLD">Assets</font>
-
-    Gathered
-    by Evan Montgomery and Lyall McClue
-
-    Leartes Studios
-
-    Marpa Studio
-
-    NotAnotherApocalypticCo
-
-    RetroStyle
-    Games
-
-    Evan Montgomery
-
-    Dany Zaky
-
-    Vefects
-
-    Navidtbt
-
-    Fun
-    Assets
-
-    Pxltiger
-
-    PixelPulse
-
-    Kobra Game Studios
-
-    Sickhead Games
-
-    Unity
-    Technologies
-
-
-    <font="RAJDHANI-BOLD">Concept and story by</font>
-
-    Andrew
-    Forrest
-
-    Evan Montgomery
-
-    Lyall McClue
-
-    Emilia Gibson
-
-
-    <font="RAJDHANI-BOLD">Documentation</font>
-
-    Emilia
-    Gibson
-
-
-    <font="RAJDHANI-BOLD">Beta Testers</font>
-
-    NAME 1
-
-    NAME
-    2
-
-    NAME 3
-
-
-    <font="RAJDHANI-BOLD">Made with</font>
-
-    Unity 6
-
-
-    <font="RAJDHANI-BOLD">Music</font>
-
-    Juanjo
-    Sound
-
-
-    <font="RAJDHANI-BOLD">Thanks for playing!</font>'
+  m_text: "<font=\"RAJDHANI-BOLD\"><size=96><color=\"red\">PROJECT NECROSIS</color></size></font>\nCreated
+    by Oddform Unlimited\n\n<font=\"RAJDHANI-BOLD\">Lead Programmer</font>\nAndrew
+    Forrest\n\n<font=\"RAJDHANI-BOLD\">Lead Artist</font>\nEvan Montgomery\n\n<font=\"RAJDHANI-BOLD\">Level
+    Designer</font>\nLyall McClue\n\n<font=\"RAJDHANI-BOLD\">Assets</font>\nGathered
+    by Evan Montgomery and Lyall McClue\nLeartes Studios\nMarpa Studio\nNotAnotherApocalypticCo\nRetroStyle
+    Games\nEvan Montgomery\nDany Zaky\nVefects\nNavidtbt\nFun Assets\nPxltiger\nPixelPulse\nKobra
+    Game Studios\nSickhead Games\nUnity Technologies\n\n<font=\"RAJDHANI-BOLD\">Concept
+    and story by</font>\nAndrew Forrest\nEvan Montgomery\nLyall McClue\nEmilia Gibson\n\n<font=\"RAJDHANI-BOLD\">Documentation</font>\nAndrew
+    Forrest\nEvan Montgomery\nLyall McClue\nEmilia Gibson\n\n<font=\"RAJDHANI-BOLD\">Beta
+    Testers</font>\nJohn A Curran.\nBrian McGowan. \r\nLaura Sherwood.\n\n<font=\"RAJDHANI-BOLD\">Made
+    with</font>\nUnity 6\n\n<font=\"RAJDHANI-BOLD\">Music</font>\nJuanjo Sound\n\n<font=\"RAJDHANI-BOLD\">Thanks
+    for playing!</font>"
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 006b874c419ad234dbffa8de644fb044, type: 2}
   m_sharedMaterial: {fileID: 2748838460033020388, guid: 006b874c419ad234dbffa8de644fb044, type: 2}
