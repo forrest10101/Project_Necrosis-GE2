@@ -1593,6 +1593,7 @@ GameObject:
   - component: {fileID: 38687297}
   - component: {fileID: 38687296}
   - component: {fileID: 38687295}
+  - component: {fileID: 38687298}
   m_Layer: 0
   m_Name: Cube (37)
   m_TagString: Untagged
@@ -1689,6 +1690,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 38687293}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &38687298
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 38687293}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &41998337
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2711,6 +2728,7 @@ Transform:
   - {fileID: 1956145473}
   - {fileID: 536721207}
   - {fileID: 1177532400}
+  - {fileID: 1647571627}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &68128374
@@ -6333,6 +6351,7 @@ GameObject:
   - component: {fileID: 156125301}
   - component: {fileID: 156125300}
   - component: {fileID: 156125299}
+  - component: {fileID: 156125302}
   m_Layer: 0
   m_Name: Cube (07)
   m_TagString: Untagged
@@ -6429,6 +6448,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 156125297}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &156125302
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 156125297}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &156138069
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -8121,6 +8156,7 @@ GameObject:
   - component: {fileID: 185337842}
   - component: {fileID: 185337841}
   - component: {fileID: 185337840}
+  - component: {fileID: 185337843}
   m_Layer: 0
   m_Name: Cube (40)
   m_TagString: Untagged
@@ -8217,6 +8253,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 185337838}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &185337843
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 185337838}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &187263931
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -17354,6 +17406,7 @@ GameObject:
   - component: {fileID: 434976882}
   - component: {fileID: 434976881}
   - component: {fileID: 434976880}
+  - component: {fileID: 434976883}
   m_Layer: 0
   m_Name: Cube (34)
   m_TagString: Untagged
@@ -17450,6 +17503,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 434976878}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &434976883
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 434976878}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &436448743 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1030979431, guid: abc00000000012039983182886384465, type: 3}
@@ -17563,6 +17632,7 @@ GameObject:
   - component: {fileID: 441823265}
   - component: {fileID: 441823264}
   - component: {fileID: 441823263}
+  - component: {fileID: 441823266}
   m_Layer: 0
   m_Name: Cube (39)
   m_TagString: Untagged
@@ -17659,6 +17729,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 441823261}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &441823266
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 441823261}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &441899969
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -28850,6 +28936,10 @@ PrefabInstance:
       propertyPath: m_StaticEditorFlags
       value: 18
       objectReference: {fileID: 0}
+    - target: {fileID: 3630983130738417110, guid: e91fa0fac941e714e8c4d5709097019f, type: 3}
+      propertyPath: m_Volume
+      value: 0.27
+      objectReference: {fileID: 0}
     - target: {fileID: 6167940340674716932, guid: e91fa0fac941e714e8c4d5709097019f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 18
@@ -30461,6 +30551,7 @@ GameObject:
   - component: {fileID: 632032014}
   - component: {fileID: 632032013}
   - component: {fileID: 632032012}
+  - component: {fileID: 632032015}
   m_Layer: 0
   m_Name: Cube (28)
   m_TagString: Untagged
@@ -30557,6 +30648,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 632032010}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &632032015
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 632032010}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &633150371 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3627104773507844134, guid: 640d95d1723864f429660631a5c301e9, type: 3}
@@ -31403,6 +31510,7 @@ GameObject:
   - component: {fileID: 646609018}
   - component: {fileID: 646609017}
   - component: {fileID: 646609016}
+  - component: {fileID: 646609019}
   m_Layer: 0
   m_Name: Cube (26)
   m_TagString: Untagged
@@ -31499,6 +31607,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 646609014}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &646609019
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 646609014}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &646853000
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -32108,6 +32232,7 @@ GameObject:
   - component: {fileID: 659991785}
   - component: {fileID: 659991784}
   - component: {fileID: 659991783}
+  - component: {fileID: 659991786}
   m_Layer: 0
   m_Name: Cube (17)
   m_TagString: Untagged
@@ -32204,6 +32329,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 659991781}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &659991786
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 659991781}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &660243595
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34485,6 +34626,7 @@ GameObject:
   - component: {fileID: 696818744}
   - component: {fileID: 696818743}
   - component: {fileID: 696818742}
+  - component: {fileID: 696818745}
   m_Layer: 0
   m_Name: Cube (68)
   m_TagString: Untagged
@@ -34581,6 +34723,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 696818740}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &696818745
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 696818740}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &698914556
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -34718,6 +34876,7 @@ GameObject:
   - component: {fileID: 699606715}
   - component: {fileID: 699606714}
   - component: {fileID: 699606713}
+  - component: {fileID: 699606716}
   m_Layer: 0
   m_Name: Cube (70)
   m_TagString: Untagged
@@ -34814,6 +34973,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 699606711}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &699606716
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 699606711}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &702219673
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35765,6 +35940,7 @@ GameObject:
   - component: {fileID: 729421912}
   - component: {fileID: 729421911}
   - component: {fileID: 729421910}
+  - component: {fileID: 729421913}
   m_Layer: 0
   m_Name: Cube (08)
   m_TagString: Untagged
@@ -35861,6 +36037,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 729421908}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &729421913
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 729421908}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &730776290
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -35951,6 +36143,7 @@ GameObject:
   - component: {fileID: 731323451}
   - component: {fileID: 731323450}
   - component: {fileID: 731323449}
+  - component: {fileID: 731323452}
   m_Layer: 0
   m_Name: Cube (24)
   m_TagString: Untagged
@@ -36047,6 +36240,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 731323447}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &731323452
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 731323447}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &732351475 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5725000371507048362, guid: b2452a5c2cd649a4db9eebcd16f7b155, type: 3}
@@ -37657,6 +37866,7 @@ GameObject:
   - component: {fileID: 760004974}
   - component: {fileID: 760004973}
   - component: {fileID: 760004972}
+  - component: {fileID: 760004975}
   m_Layer: 0
   m_Name: Cube (44)
   m_TagString: Untagged
@@ -37753,6 +37963,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 760004970}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &760004975
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 760004970}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &760969882
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -38580,6 +38806,7 @@ GameObject:
   - component: {fileID: 777090154}
   - component: {fileID: 777090153}
   - component: {fileID: 777090152}
+  - component: {fileID: 777090155}
   m_Layer: 0
   m_Name: Cube (45)
   m_TagString: Untagged
@@ -38676,6 +38903,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 777090150}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &777090155
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 777090150}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &779941028 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5725000371507048362, guid: b2452a5c2cd649a4db9eebcd16f7b155, type: 3}
@@ -38958,6 +39201,7 @@ GameObject:
   - component: {fileID: 788384202}
   - component: {fileID: 788384201}
   - component: {fileID: 788384200}
+  - component: {fileID: 788384203}
   m_Layer: 0
   m_Name: Cube (47)
   m_TagString: Untagged
@@ -39054,6 +39298,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 788384198}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &788384203
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 788384198}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &789286421 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6269635625250689571, guid: 1b890216c6645c648bfde4c7ba8f0b08, type: 3}
@@ -39310,6 +39570,7 @@ GameObject:
   - component: {fileID: 795626476}
   - component: {fileID: 795626475}
   - component: {fileID: 795626474}
+  - component: {fileID: 795626477}
   m_Layer: 0
   m_Name: Cube (22)
   m_TagString: Untagged
@@ -39406,6 +39667,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 795626472}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &795626477
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 795626472}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &796384162
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -40689,6 +40966,7 @@ GameObject:
   - component: {fileID: 817532019}
   - component: {fileID: 817532018}
   - component: {fileID: 817532017}
+  - component: {fileID: 817532020}
   m_Layer: 0
   m_Name: Cube (32)
   m_TagString: Untagged
@@ -40785,6 +41063,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 817532015}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &817532020
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 817532015}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &819157815
 GameObject:
   m_ObjectHideFlags: 0
@@ -41146,6 +41440,7 @@ GameObject:
   - component: {fileID: 823081349}
   - component: {fileID: 823081348}
   - component: {fileID: 823081347}
+  - component: {fileID: 823081350}
   m_Layer: 0
   m_Name: Cube (73)
   m_TagString: Untagged
@@ -41242,6 +41537,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 823081345}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &823081350
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 823081345}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &823219137 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 816839028834127517, guid: 56553c59a52bf504aaac866c7f4030cd, type: 3}
@@ -42335,6 +42646,7 @@ GameObject:
   - component: {fileID: 851219787}
   - component: {fileID: 851219786}
   - component: {fileID: 851219785}
+  - component: {fileID: 851219788}
   m_Layer: 0
   m_Name: Cube (12)
   m_TagString: Untagged
@@ -42431,6 +42743,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851219783}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &851219788
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 851219783}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &852818635
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -42903,6 +43231,7 @@ GameObject:
   - component: {fileID: 863911499}
   - component: {fileID: 863911498}
   - component: {fileID: 863911497}
+  - component: {fileID: 863911500}
   m_Layer: 0
   m_Name: Cube (90)
   m_TagString: Untagged
@@ -42999,6 +43328,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 863911495}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &863911500
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 863911495}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &865006526
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -44996,6 +45341,10 @@ PrefabInstance:
     - target: {fileID: 2938931511937748487, guid: e91fa0fac941e714e8c4d5709097019f, type: 3}
       propertyPath: m_StaticEditorFlags
       value: 18
+      objectReference: {fileID: 0}
+    - target: {fileID: 3630983130738417110, guid: e91fa0fac941e714e8c4d5709097019f, type: 3}
+      propertyPath: m_Volume
+      value: 0.22
       objectReference: {fileID: 0}
     - target: {fileID: 3630983130738417110, guid: e91fa0fac941e714e8c4d5709097019f, type: 3}
       propertyPath: MinDistance
@@ -48176,6 +48525,7 @@ GameObject:
   - component: {fileID: 951160633}
   - component: {fileID: 951160632}
   - component: {fileID: 951160631}
+  - component: {fileID: 951160634}
   m_Layer: 0
   m_Name: Cube (04)
   m_TagString: Untagged
@@ -48272,6 +48622,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 951160629}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &951160634
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 951160629}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &952234174 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1991787643852910506, guid: db1aea694f5978949bab1b3e7c032f41, type: 3}
@@ -48454,6 +48820,7 @@ GameObject:
   - component: {fileID: 962998474}
   - component: {fileID: 962998473}
   - component: {fileID: 962998472}
+  - component: {fileID: 962998475}
   m_Layer: 0
   m_Name: Cube (46)
   m_TagString: Untagged
@@ -48550,6 +48917,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 962998470}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &962998475
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 962998470}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &963281317
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -49584,6 +49967,7 @@ GameObject:
   - component: {fileID: 987657174}
   - component: {fileID: 987657173}
   - component: {fileID: 987657172}
+  - component: {fileID: 987657175}
   m_Layer: 0
   m_Name: Cube (30)
   m_TagString: Untagged
@@ -49680,6 +50064,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 987657170}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &987657175
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 987657170}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &989994942 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1991787643852910506, guid: db1aea694f5978949bab1b3e7c032f41, type: 3}
@@ -49697,6 +50097,7 @@ GameObject:
   - component: {fileID: 990186207}
   - component: {fileID: 990186206}
   - component: {fileID: 990186205}
+  - component: {fileID: 990186208}
   m_Layer: 0
   m_Name: Cube (19)
   m_TagString: Untagged
@@ -49793,6 +50194,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 990186203}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &990186208
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 990186203}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &990858779 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 816839028834127517, guid: 56553c59a52bf504aaac866c7f4030cd, type: 3}
@@ -53463,6 +53880,7 @@ GameObject:
   - component: {fileID: 1073793305}
   - component: {fileID: 1073793304}
   - component: {fileID: 1073793303}
+  - component: {fileID: 1073793306}
   m_Layer: 0
   m_Name: Cube (41)
   m_TagString: Untagged
@@ -53559,6 +53977,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1073793301}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1073793306
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1073793301}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1074020902 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 2667757121467707793, guid: 691d201409042b143af4574240386e30, type: 3}
@@ -55278,6 +55712,7 @@ GameObject:
   - component: {fileID: 1091645111}
   - component: {fileID: 1091645110}
   - component: {fileID: 1091645109}
+  - component: {fileID: 1091645112}
   m_Layer: 0
   m_Name: Cube (29)
   m_TagString: Untagged
@@ -55374,6 +55809,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1091645107}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1091645112
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1091645107}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1091766138
 GameObject:
   m_ObjectHideFlags: 0
@@ -57161,6 +57612,7 @@ GameObject:
   - component: {fileID: 1131583419}
   - component: {fileID: 1131583418}
   - component: {fileID: 1131583417}
+  - component: {fileID: 1131583420}
   m_Layer: 0
   m_Name: Cube (05)
   m_TagString: Untagged
@@ -57257,6 +57709,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1131583415}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1131583420
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1131583415}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1131588139
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -57510,6 +57978,7 @@ GameObject:
   - component: {fileID: 1137137046}
   - component: {fileID: 1137137045}
   - component: {fileID: 1137137044}
+  - component: {fileID: 1137137047}
   m_Layer: 0
   m_Name: Cube (3)
   m_TagString: Untagged
@@ -57606,6 +58075,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1137137042}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1137137047
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1137137042}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1137921049 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5725000371507048362, guid: b2452a5c2cd649a4db9eebcd16f7b155, type: 3}
@@ -58001,6 +58486,7 @@ GameObject:
   - component: {fileID: 1153463253}
   - component: {fileID: 1153463252}
   - component: {fileID: 1153463251}
+  - component: {fileID: 1153463254}
   m_Layer: 0
   m_Name: Cube (38)
   m_TagString: Untagged
@@ -58097,6 +58583,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1153463249}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1153463254
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1153463249}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1154469945
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -62343,6 +62845,7 @@ GameObject:
   - component: {fileID: 1241517240}
   - component: {fileID: 1241517239}
   - component: {fileID: 1241517238}
+  - component: {fileID: 1241517241}
   m_Layer: 0
   m_Name: Cube (31)
   m_TagString: Untagged
@@ -62439,6 +62942,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1241517236}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1241517241
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1241517236}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1242816534 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1991787643852910506, guid: db1aea694f5978949bab1b3e7c032f41, type: 3}
@@ -63084,6 +63603,7 @@ GameObject:
   - component: {fileID: 1257019729}
   - component: {fileID: 1257019728}
   - component: {fileID: 1257019727}
+  - component: {fileID: 1257019730}
   m_Layer: 0
   m_Name: Cube (67)
   m_TagString: Untagged
@@ -63180,6 +63700,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1257019725}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1257019730
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1257019725}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1258367105 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1030974477, guid: abc00000000017426744107640544190, type: 3}
@@ -63286,6 +63822,7 @@ GameObject:
   - component: {fileID: 1262722762}
   - component: {fileID: 1262722761}
   - component: {fileID: 1262722760}
+  - component: {fileID: 1262722763}
   m_Layer: 0
   m_Name: Cube (16)
   m_TagString: Untagged
@@ -63382,6 +63919,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1262722758}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1262722763
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1262722758}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1262926329 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1030974513, guid: abc00000000005366499424036590853, type: 3}
@@ -64444,6 +64997,7 @@ GameObject:
   - component: {fileID: 1282014972}
   - component: {fileID: 1282014971}
   - component: {fileID: 1282014970}
+  - component: {fileID: 1282014973}
   m_Layer: 0
   m_Name: Cube (48)
   m_TagString: Untagged
@@ -64540,6 +65094,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1282014968}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1282014973
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1282014968}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1282813448
 GameObject:
   m_ObjectHideFlags: 0
@@ -67163,6 +67733,7 @@ GameObject:
   - component: {fileID: 1324712047}
   - component: {fileID: 1324712046}
   - component: {fileID: 1324712045}
+  - component: {fileID: 1324712048}
   m_Layer: 0
   m_Name: Cube (68)
   m_TagString: Untagged
@@ -67259,6 +67830,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1324712043}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1324712048
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1324712043}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1325261227
 GameObject:
   m_ObjectHideFlags: 0
@@ -73363,6 +73950,7 @@ GameObject:
   - component: {fileID: 1424504870}
   - component: {fileID: 1424504869}
   - component: {fileID: 1424504868}
+  - component: {fileID: 1424504871}
   m_Layer: 0
   m_Name: Cube (71)
   m_TagString: Untagged
@@ -73459,6 +74047,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1424504866}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1424504871
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1424504866}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1425296029 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5293977287317704426, guid: dc40d922266dceb4ba89b6298408ecb0, type: 3}
@@ -75680,6 +76284,7 @@ GameObject:
   - component: {fileID: 1476597419}
   - component: {fileID: 1476597418}
   - component: {fileID: 1476597417}
+  - component: {fileID: 1476597420}
   m_Layer: 0
   m_Name: Cube (15)
   m_TagString: Untagged
@@ -75776,6 +76381,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1476597415}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1476597420
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1476597415}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1477192365 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1991787643852910506, guid: db1aea694f5978949bab1b3e7c032f41, type: 3}
@@ -77424,6 +78045,7 @@ GameObject:
   - component: {fileID: 1515241760}
   - component: {fileID: 1515241759}
   - component: {fileID: 1515241758}
+  - component: {fileID: 1515241761}
   m_Layer: 0
   m_Name: Cube (23)
   m_TagString: Untagged
@@ -77520,6 +78142,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1515241756}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1515241761
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1515241756}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1518356342 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1030976170, guid: abc00000000006521924112888093487, type: 3}
@@ -77991,6 +78629,7 @@ GameObject:
   - component: {fileID: 1531549891}
   - component: {fileID: 1531549890}
   - component: {fileID: 1531549889}
+  - component: {fileID: 1531549892}
   m_Layer: 0
   m_Name: Cube (67)
   m_TagString: Untagged
@@ -78087,6 +78726,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1531549887}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1531549892
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1531549887}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1534275692
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -80679,6 +81334,7 @@ GameObject:
   - component: {fileID: 1593083550}
   - component: {fileID: 1593083549}
   - component: {fileID: 1593083548}
+  - component: {fileID: 1593083551}
   m_Layer: 0
   m_Name: Cube (35)
   m_TagString: Untagged
@@ -80775,6 +81431,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1593083546}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1593083551
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1593083546}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1595052506
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -83573,6 +84245,7 @@ GameObject:
   - component: {fileID: 1639502133}
   - component: {fileID: 1639502132}
   - component: {fileID: 1639502131}
+  - component: {fileID: 1639502134}
   m_Layer: 0
   m_Name: Cube (69)
   m_TagString: Untagged
@@ -83669,6 +84342,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1639502129}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1639502134
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1639502129}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1642064032
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -83966,7 +84655,7 @@ Transform:
   m_GameObject: {fileID: 1647571626}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 1032.505, y: 431.86356, z: 4.5271645}
+  m_LocalPosition: {x: 1041.3923, y: 437.00113, z: 103.97743}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -84028,7 +84717,7 @@ Transform:
   - {fileID: 1424504867}
   - {fileID: 1855471427}
   - {fileID: 823081346}
-  m_Father: {fileID: 0}
+  m_Father: {fileID: 68128373}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1650345498
 PrefabInstance:
@@ -87015,6 +87704,7 @@ GameObject:
   - component: {fileID: 1700696712}
   - component: {fileID: 1700696711}
   - component: {fileID: 1700696710}
+  - component: {fileID: 1700696713}
   m_Layer: 0
   m_Name: Cube (13)
   m_TagString: Untagged
@@ -87111,6 +87801,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1700696708}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1700696713
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1700696708}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1702866064
 GameObject:
   m_ObjectHideFlags: 0
@@ -87482,6 +88188,7 @@ GameObject:
   - component: {fileID: 1708614545}
   - component: {fileID: 1708614544}
   - component: {fileID: 1708614543}
+  - component: {fileID: 1708614546}
   m_Layer: 0
   m_Name: Cube (42)
   m_TagString: Untagged
@@ -87578,6 +88285,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1708614541}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1708614546
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1708614541}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1709228912 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 8820357280909059252, guid: fd91a45b9242d2a49b339262053519ef, type: 3}
@@ -89178,6 +89901,7 @@ GameObject:
   - component: {fileID: 1736535834}
   - component: {fileID: 1736535833}
   - component: {fileID: 1736535832}
+  - component: {fileID: 1736535835}
   m_Layer: 0
   m_Name: Cube (20)
   m_TagString: Untagged
@@ -89274,6 +89998,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1736535830}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1736535835
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1736535830}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1737298886
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -90831,6 +91571,7 @@ GameObject:
   - component: {fileID: 1771439857}
   - component: {fileID: 1771439856}
   - component: {fileID: 1771439855}
+  - component: {fileID: 1771439858}
   m_Layer: 0
   m_Name: Cube (36)
   m_TagString: Untagged
@@ -90927,6 +91668,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1771439853}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1771439858
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1771439853}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1771980341
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -91182,6 +91939,7 @@ GameObject:
   - component: {fileID: 1774341848}
   - component: {fileID: 1774341847}
   - component: {fileID: 1774341846}
+  - component: {fileID: 1774341849}
   m_Layer: 0
   m_Name: Cube (33)
   m_TagString: Untagged
@@ -91278,6 +92036,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1774341844}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1774341849
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1774341844}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1774539220 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 747673831815883622, guid: bab38772eadf448499c642b215968814, type: 3}
@@ -92388,6 +93162,7 @@ GameObject:
   - component: {fileID: 1803521027}
   - component: {fileID: 1803521026}
   - component: {fileID: 1803521025}
+  - component: {fileID: 1803521028}
   m_Layer: 0
   m_Name: Cube (49)
   m_TagString: Untagged
@@ -92484,6 +93259,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1803521023}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1803521028
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1803521023}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1803560106
 GameObject:
   m_ObjectHideFlags: 0
@@ -92496,6 +93287,7 @@ GameObject:
   - component: {fileID: 1803560110}
   - component: {fileID: 1803560109}
   - component: {fileID: 1803560108}
+  - component: {fileID: 1803560111}
   m_Layer: 0
   m_Name: Cube (06)
   m_TagString: Untagged
@@ -92592,6 +93384,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1803560106}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1803560111
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1803560106}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1805562706 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1030973484, guid: abc00000000003804587965868589106, type: 3}
@@ -93556,6 +94364,7 @@ GameObject:
   - component: {fileID: 1826740663}
   - component: {fileID: 1826740662}
   - component: {fileID: 1826740661}
+  - component: {fileID: 1826740664}
   m_Layer: 0
   m_Name: Cube (10)
   m_TagString: Untagged
@@ -93652,6 +94461,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1826740659}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1826740664
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1826740659}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1829251170 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5725000371507048362, guid: b2452a5c2cd649a4db9eebcd16f7b155, type: 3}
@@ -93975,6 +94800,7 @@ GameObject:
   - component: {fileID: 1841270528}
   - component: {fileID: 1841270527}
   - component: {fileID: 1841270526}
+  - component: {fileID: 1841270529}
   m_Layer: 0
   m_Name: Cube (43)
   m_TagString: Untagged
@@ -94071,6 +94897,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1841270524}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1841270529
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1841270524}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1843567054
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -94311,6 +95153,7 @@ GameObject:
   - component: {fileID: 1848028838}
   - component: {fileID: 1848028837}
   - component: {fileID: 1848028836}
+  - component: {fileID: 1848028839}
   m_Layer: 0
   m_Name: Cube (25)
   m_TagString: Untagged
@@ -94407,6 +95250,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1848028834}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1848028839
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1848028834}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1849250506
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -94515,6 +95374,7 @@ GameObject:
   - component: {fileID: 1855471430}
   - component: {fileID: 1855471429}
   - component: {fileID: 1855471428}
+  - component: {fileID: 1855471431}
   m_Layer: 0
   m_Name: Cube (72)
   m_TagString: Untagged
@@ -94611,6 +95471,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1855471426}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1855471431
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1855471426}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1 &1857546843
 GameObject:
   m_ObjectHideFlags: 0
@@ -94849,6 +95725,7 @@ GameObject:
   - component: {fileID: 1862518443}
   - component: {fileID: 1862518442}
   - component: {fileID: 1862518441}
+  - component: {fileID: 1862518444}
   m_Layer: 0
   m_Name: Cube (27)
   m_TagString: Untagged
@@ -94945,6 +95822,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1862518439}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1862518444
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1862518439}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1864701174 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5725000371507048362, guid: b2452a5c2cd649a4db9eebcd16f7b155, type: 3}
@@ -96942,6 +97835,7 @@ GameObject:
   - component: {fileID: 1917459357}
   - component: {fileID: 1917459356}
   - component: {fileID: 1917459355}
+  - component: {fileID: 1917459358}
   m_Layer: 0
   m_Name: Cube (11)
   m_TagString: Untagged
@@ -97038,6 +97932,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1917459353}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1917459358
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1917459353}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!4 &1919707905 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 5725000371507048362, guid: b2452a5c2cd649a4db9eebcd16f7b155, type: 3}
@@ -98754,6 +99664,7 @@ GameObject:
   - component: {fileID: 1961141021}
   - component: {fileID: 1961141020}
   - component: {fileID: 1961141019}
+  - component: {fileID: 1961141022}
   m_Layer: 0
   m_Name: Cube (21)
   m_TagString: Untagged
@@ -98850,6 +99761,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1961141017}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1961141022
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1961141017}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1962855852
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -99746,6 +100673,7 @@ GameObject:
   - component: {fileID: 1987786076}
   - component: {fileID: 1987786075}
   - component: {fileID: 1987786074}
+  - component: {fileID: 1987786077}
   m_Layer: 0
   m_Name: Cube (18)
   m_TagString: Untagged
@@ -99842,6 +100770,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1987786072}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &1987786077
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1987786072}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &1987797415
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -100270,6 +101214,7 @@ GameObject:
   - component: {fileID: 2004695310}
   - component: {fileID: 2004695309}
   - component: {fileID: 2004695308}
+  - component: {fileID: 2004695311}
   m_Layer: 0
   m_Name: Cube (14)
   m_TagString: Untagged
@@ -100366,6 +101311,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2004695306}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &2004695311
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2004695306}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &2005042338
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -101166,10 +102127,6 @@ PrefabInstance:
     - target: {fileID: 6510378970116771217, guid: dc40d922266dceb4ba89b6298408ecb0, type: 3}
       propertyPath: m_Name
       value: Spawner2
-      objectReference: {fileID: 0}
-    - target: {fileID: 6762282686802013481, guid: dc40d922266dceb4ba89b6298408ecb0, type: 3}
-      propertyPath: areaUnlocked
-      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -104768,6 +105725,7 @@ GameObject:
   - component: {fileID: 2101001245}
   - component: {fileID: 2101001244}
   - component: {fileID: 2101001243}
+  - component: {fileID: 2101001246}
   m_Layer: 0
   m_Name: Cube (09)
   m_TagString: Untagged
@@ -104864,6 +105822,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2101001241}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &2101001246
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2101001241}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &2101877616
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -105463,6 +106437,7 @@ GameObject:
   - component: {fileID: 2115008929}
   - component: {fileID: 2115008928}
   - component: {fileID: 2115008927}
+  - component: {fileID: 2115008930}
   m_Layer: 0
   m_Name: Cube (67)
   m_TagString: Untagged
@@ -105559,6 +106534,22 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2115008925}
   m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
+--- !u!208 &2115008930
+NavMeshObstacle:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2115008925}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Shape: 1
+  m_Extents: {x: 0.5, y: 0.5, z: 0.5}
+  m_MoveThreshold: 0.1
+  m_Carve: 1
+  m_CarveOnlyStationary: 1
+  m_Center: {x: 0, y: 0, z: 0}
+  m_TimeToStationary: 0.5
 --- !u!1001 &2121231910
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -108198,7 +109189,6 @@ SceneRoots:
   - {fileID: 6700554877824567523}
   - {fileID: 329898150}
   - {fileID: 68128373}
-  - {fileID: 1647571627}
   - {fileID: 460609221}
   - {fileID: 1769356369}
   - {fileID: 1022336999}

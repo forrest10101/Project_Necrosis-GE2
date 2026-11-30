@@ -50,4 +50,4 @@ MonoBehaviour:
   areaUnlocked: 0
   player: {fileID: 0}
   minDistanceFromPlayer: 5
-  maxDistanceFromPlayer: 50
+  maxDistanceFromPlayer: 150
